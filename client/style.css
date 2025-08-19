@@ -1,0 +1,156 @@
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;
+}
+
+:root {
+  --bg: #f5f6fa;
+  --card: #fff;
+  --text: #333;
+  --border: #ddd;
+}
+
+body.dark {
+  --bg: #181a1b;
+  --card: #242627;
+  --text: #f1f1f1;
+  --border: #444;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+.form-section, .preview-section {
+  flex: 1;
+  background: var(--card);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+}
+
+.submit-btn {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #357abd;
+}
+
+.secondary-btn {
+  background: #eee;
+  color: #333;
+  border: none;
+  cursor: pointer;
+}
+
+.secondary-btn:hover {
+  background: #ddd;
+}
+
+#preview {
+  border: 1px solid var(--border);
+  padding: 15px;
+  border-radius: 8px;
+  background: var(--bg);
+  min-height: 200px;
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+/* Invoice Preview Styling */
+.invoice-preview {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: auto;
+  font-family: 'Inter', sans-serif;
+  color: black;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.invoice-header h1 {
+  font-size: 24px;
+  color: #4a90e2;
+}
+
+.invoice-header img {
+  max-height: 50px;
+  object-fit: contain;
+}
+
+.invoice-details {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.invoice-preview table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.invoice-preview th, .invoice-preview td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.invoice-preview th {
+  background: #f8f8f8;
+}
+
+.invoice-summary {
+  margin-top: 15px;
+  text-align: right;
+}
+
+.invoice-summary p, .invoice-summary h3 {
+  margin: 5px 0;
+}
+
+.invoice-notes {
+  margin-top: 15px;
+  font-size: 13px;
+  font-style: italic;
+}

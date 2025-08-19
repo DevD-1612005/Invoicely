@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Invoicely</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <header>
+    <h1>🧾 Invoicely</h1>
+    <button id="themeToggle">🌙 Dark Mode</button>
+  </header>
+
+  <div class="container">
+    <section class="form-section">
+      <form id="invoiceForm">
+
+        <h3>Branding</h3>
+        <input type="file" id="logoUpload" accept="image/*">
+
+        <h3>Client Details</h3>
+        <input type="text" name="name" placeholder="Client Name" required />
+        <input type="email" name="email" placeholder="Client Email" required />
+        <input type="text" name="address" placeholder="Client Address" required />
+
+        <h3>Items</h3>
+        <div id="items"></div>
+        <button type="button" id="addItemBtn" class="secondary-btn">+ Add Item</button>
+
+        <h3>Other</h3>
+        <input type="number" name="taxRate" step="0.01" placeholder="Tax Rate (e.g. 0.18)" />
+        <textarea name="notes" placeholder="Notes"></textarea>
+
+        <button type="submit" class="submit-btn">Generate Invoice</button>
+      </form>
+    </section>
+
+    <section class="preview-section">
+      <h2>Live Preview</h2>
+      <div id="preview"><em>Fill the form to see preview...</em></div>
+      <button id="downloadPdfBtn" class="secondary-btn" style="display:none;">📥 Download PDF</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
